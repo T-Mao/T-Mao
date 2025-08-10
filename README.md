@@ -54,3 +54,6 @@ I’m a mobile & full-stack engineer who ships polished apps end-to-end. I care 
   - XCTest; XCUITest; Flutter integration tests; Jest; Playwright; Postman; coverage & regression pipelines
 - **DevOps & Tooling**
   - Git; GitHub Actions; Fastlane; Jira; Stripe APIs; Firebase Crashlytics; Agile/Scrum
+
+## GitHub Stats
+<img width="1051" height="230" alt="image" src="https://github.com/user-attachments/assets/42935580-37e3-4014-af84-583057415a92" />
