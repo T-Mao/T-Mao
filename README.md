@@ -1,16 +1,56 @@
-## Hi there 👋
+# Hi, I’m Tongze Mao!
 
-<!--
-**T-Mao/T-Mao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a mobile & full-stack engineer who ships polished apps end-to-end. I care about fast iteration, dependable UX, and measurable impact.
 
-Here are some ideas to get you started:
+- **Email:** [tongzemao@gmail.com](mailto:tongzemao@gmail.com)
+- **Portfolio:** [https://t-mao.github.io](https://t-mao.github.io)
+  - Download **[DoneTodo](https://apps.apple.com/us/app/donetodo-task/id6743181289)** - App Store **#18 Productivity**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Education
+
+[**University of California, Irvine (UCI)**](https://t-mao.github.io/projects/UCI/) - *`Sept 2020 – Jun 2024`*
+
+> - Bachelor of Science in **Computer Science**
+>   - Specialized in *Intelligent Systems*
+> - Bachelor of Science in **Informatics**
+>   - Specialized in *Human‑Computer Interaction*
+> - Minor in **Statistics**
+
+* GPA **3.94/4.00**
+* Cum Laude
+* Dean’s Honor List (Top 5%)
+
+*Relevant coursework: Data Structures, Operating Systems, Machine Learning, Software Testing, Probability & Statistics*
+
+## Experience
+
+* [**SupTech**](https://t-mao.github.io/projects/SupTech/) — Full-Stack Software Engineer & Team Lead
+
+* [**TZAppify**](https://t-mao.github.io/projects/TZAppify/) — Founder & Principal Engineer
+
+* [**The Chinese University of Hong Kong**](https://t-mao.github.io/projects/CUHK/) — Research Intern, Stereo 3D Reconstruction
+
+## Selected Projects
+
+* **Progress-Tracker API** (Java / Spring Boot / MySQL / Jacoco / Gradle)
+
+* **Goshsha App — AR Shopping** (React Native · iOS/Android / Firebase)
+
+* **HowDidI — Résumé-Sharing Platform** (Swift · iOS / Firebase)
+
+* **CheckersAI — Alpha-Beta Agent** (Python)
+
+* **Spotify Browser — Streaming PWA** (Angular / Node.js)
+
+## Technical Skills
+
+- **Languages & Frameworks** 
+  - Java; JavaScript/TypeScript (React, Angular, Node.js); Swift/SwiftUI; Dart/Flutter; Python; C++; SQL
+- **Front End & Mobile**
+  - React; Angular; Flutter (iOS & Android); iOS SDK (UIKit, StoreKit, Core Data); React Native; Figma
+- **Back End & Cloud**
+  - Spring Boot; Firebase; MySQL; MongoDB; Docker; WebSocket; REST & GraphQL APIs
+- **Testing & QA**
+  - XCTest; XCUITest; Flutter integration tests; Jest; Playwright; Postman; coverage & regression pipelines
+- **DevOps & Tooling**
+  - Git; GitHub Actions; Fastlane; Jira; Stripe APIs; Firebase Crashlytics; Agile/Scrum
