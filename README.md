@@ -56,4 +56,4 @@ I’m a mobile & full-stack engineer who ships polished apps end-to-end. I care 
   - Git; GitHub Actions; Fastlane; Jira; Stripe APIs; Firebase Crashlytics; Agile/Scrum
 
 ## GitHub Stats
-<img width="1051" height="230" alt="image" src="https://github.com/user-attachments/assets/42935580-37e3-4014-af84-583057415a92" />
+<img width="1016" height="215" alt="image" src="https://github.com/user-attachments/assets/6f30fabd-b2d2-4b45-822a-baceaa37bbd7" />
