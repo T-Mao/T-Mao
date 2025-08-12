@@ -4,7 +4,7 @@ I’m a mobile & full-stack engineer who ships polished apps end-to-end. I care 
 
 - **Email:** [tongzemao@gmail.com](mailto:tongzemao@gmail.com)
 - **Portfolio:** [https://t-mao.github.io](https://t-mao.github.io)
-  - Download **[DoneTodo]([https://apps.apple.com/us/app/donetodo-task/id6743181289](https://apps.apple.com/app/donetodo-task/id6743181289))** - App Store **#18 Productivity**
+  - Download **[DoneTodo](https://apps.apple.com/app/donetodo-task/id6743181289)** - App Store **#18 Productivity**
 
 ## Education
 
