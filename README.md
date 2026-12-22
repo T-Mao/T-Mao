@@ -6,6 +6,8 @@ I’m a mobile & full-stack engineer who ships polished apps end-to-end. I care 
 - **Portfolio:** [https://t-mao.github.io](https://t-mao.github.io)
   - Download **[DoneTodo](https://apps.apple.com/app/donetodo-task/id6743181289)** - App Store **#18 Productivity**
 
+You're wonderful, and your support means the world to me! If you've enjoyed my work, I'd be truly grateful if you'd consider [supporting me](https://buy.stripe.com/4gM3cwekGgA8cdj72K8IU00). Thank you so much for being here! 💖
+
 ## Education
 
 [**University of California, Irvine (UCI)**](https://t-mao.github.io/projects/UCI/) - *`Sept 2020 – Jun 2024`*
