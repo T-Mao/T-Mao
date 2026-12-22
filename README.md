@@ -1,10 +1,21 @@
 # Hi, I’m Tongze Mao!
 
-I’m an **Associate Software Engineer in Test** at [Veeva Systems](https://t-mao.github.io/projects/Veeva/) and an **independent app developer**. I taught myself test automation while building and publishing **eight iOS apps** in Swift.
+I’m a **software engineer in test** and an **independent app developer**. I taught myself test automation while building and publishing **eight iOS apps** in Swift.
 
 - **Email** · [tongzemao@gmail.com](mailto:tongzemao@gmail.com)
 - **Portfolio** · [t-mao.github.io](https://t-mao.github.io/) · [CV](https://t-mao.github.io/cv/) · [LinkedIn](https://www.linkedin.com/in/tongze-mao/)
   - [**DoneTodo**](https://donetodo.vercel.app/en) reached [No. 18 in Productivity](https://t-mao.github.io/projects/DoneTodo/#app-store-recognition) on the App Store.
+
+## Current Role
+
+[**Veeva Systems**](https://t-mao.github.io/projects/Veeva/) - *`Sept 2025 – Present`*
+
+> **Associate Software Engineer in Test** · Infrastructure
+
+- Tested Vault Message Isolation across **four releases** and identified critical defects during the 26R2 rollout.
+- Helped build the queue automation framework and worked with the automation team to distinguish flaky tests from intermittent product defects.
+- Review workflows from an administrator’s perspective and propose design changes to developers.
+- Received [two consecutive nominations](https://t-mao.github.io/projects/Veeva/#recognition) for the Platform Outstanding Contributor Award (26R2 and 26R3).
 
 ## Education
 
@@ -22,7 +33,7 @@ I’m an **Associate Software Engineer in Test** at [Veeva Systems](https://t-ma
 
 *Relevant coursework · Data Structures, Operating Systems, Machine Learning, Software Testing, Probability & Statistics*
 
-## Experience
+## Earlier Experience
 
 ### Research
 
@@ -35,12 +46,6 @@ I’m an **Associate Software Engineer in Test** at [Veeva Systems](https://t-ma
 - Documented how COLMAP represents camera poses and how those conventions map to NeRF inputs.
 
 ### Industry
-
-- [**Veeva Systems**](https://t-mao.github.io/projects/Veeva/) — Associate Software Engineer in Test, Infrastructure
-  - Tested Vault Message Isolation across **four releases** and identified critical defects during the 26R2 rollout.
-  - Helped build the queue automation framework and worked with the automation team to distinguish flaky tests from intermittent product defects.
-  - Review workflows from an administrator’s perspective and propose design changes to developers.
-  - Received [two consecutive nominations](https://t-mao.github.io/projects/Veeva/#recognition) for the Platform Outstanding Contributor Award (26R2 and 26R3).
 
 - [**SupTech**](https://t-mao.github.io/projects/SupTech/) — Software Developer & Team Lead
   - Led development of **two cross-platform Flutter apps** for customers and technicians to schedule and track service requests.
