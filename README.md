@@ -80,4 +80,4 @@ I’m a **software engineer in test** and an **independent app developer**. I ta
 
 ---
 
-If one of my apps has helped you, you can [buy me a coffee](https://buy.stripe.com/4gM3cwekGgA8cdj72K8IU00) ☕
+*If one of my apps has helped you, you can [buy&nbsp;me&nbsp;a&nbsp;coffee](https://buy.stripe.com/4gM3cwekGgA8cdj72K8IU00)*&nbsp;☕&nbsp;♡
