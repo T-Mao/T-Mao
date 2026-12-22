@@ -1,32 +1,78 @@
-# Hi, I’m Tongze Mao 👋
+# Hi, I’m Tongze Mao!
 
-I’m an **Associate Software Engineer in Test** at [Veeva Systems](https://t-mao.github.io/projects/Veeva/) and an **independent app developer**. I got into test automation while building and publishing [eight iOS apps](https://t-mao.github.io/projects/TZAppify/) in Swift.
+I’m an **Associate Software Engineer in Test** at [Veeva Systems](https://t-mao.github.io/projects/Veeva/) and an **independent app developer**. I taught myself test automation while building and publishing **eight iOS apps** in Swift.
 
-At Veeva, I helped build the test automation framework for Vault’s message queues and caught critical defects during release testing. I also investigate flaky tests and suggest design changes to developers. A test can confirm that an alert fired. *Can the administrator reading it tell which queue needs attention?*
+- **Email** · [tongzemao@gmail.com](mailto:tongzemao@gmail.com)
+- **Portfolio** · [t-mao.github.io](https://t-mao.github.io/) · [CV](https://t-mao.github.io/cv/) · [LinkedIn](https://www.linkedin.com/in/tongze-mao/)
+  - [**DoneTodo**](https://donetodo.vercel.app/en) reached [No. 18 in Productivity](https://t-mao.github.io/projects/DoneTodo/#app-store-recognition) on the App Store.
 
-[Portfolio](https://t-mao.github.io/) · [CV](https://t-mao.github.io/cv/) · [LinkedIn](https://www.linkedin.com/in/tongze-mao/) · [Email](mailto:tongzemao@gmail.com)
+## Education
 
-## Apps you can try
+[**University of California, Irvine (UCI)**](https://t-mao.github.io/projects/UCI/) - *`Sept 2020 – Jun 2024`*
 
-- **[DoneTodo](https://donetodo.vercel.app/en)** grew out of two grids in my journal. It lets you compare your plans with how you spent your day in ten-minute blocks. The iOS version reached [No. 18 in Productivity](https://t-mao.github.io/projects/DoneTodo/#app-store-recognition) on the App Store.
-- **[Longshot](https://tongze-longshot.vercel.app/)** is a PWA that stitches screenshots offline on your device. One missing row and one duplicate can leave the image height unchanged, so [I tested the export pixel by pixel](https://t-mao.github.io/projects/Longshot/#how-i-test-for-a-missing-line).
-- **[Humfolio](https://humfolio.vercel.app/)** turns humming into notes you can edit and export as MIDI. [Detecting a brief breath](https://t-mao.github.io/projects/Humfolio/#find-the-boundary-between-repeated-notes) helps it distinguish two notes at the same pitch.
+> - Bachelor of Science in **Computer Science**
+>   - Specialized in *Intelligent Systems*
+> - Bachelor of Science in **Informatics**
+>   - Specialized in *Human-Computer Interaction*
+> - Minor in **Statistics**
 
-## Code on GitHub
+* GPA **3.94/4.00**
+* Cum Laude
+* Dean’s Honor List for **10 quarters**
 
-- [CSV Comparator](https://github.com/T-Mao/csv-comparator) · A Java command-line tool with [JUnit tests](https://github.com/T-Mao/csv-comparator/blob/main/app/src/test/java/org/example/CsvComparatorTest.java) for missing rows, mismatched columns, and empty files.
-- [RangeList](https://github.com/T-Mao/range-list/blob/main/RangeList.js) · A JavaScript class that updates overlapping ranges and stores only the points where the value changes.
+*Relevant coursework · Data Structures, Operating Systems, Machine Learning, Software Testing, Probability & Statistics*
 
-<details>
-<summary>Education and earlier work</summary>
+## Experience
 
-I graduated *cum laude* from [UC Irvine](https://t-mao.github.io/projects/UCI/) with a **double major** in **Computer Science** and **Informatics**, and a **minor** in **Statistics**. My GPA was 3.94/4.00.
+### Research
 
-I led development of two Flutter apps at [SupTech](https://t-mao.github.io/projects/SupTech/) and founded [TZAppify](https://t-mao.github.io/projects/TZAppify/), my independent app studio. As a research intern at [The Chinese University of Hong Kong](https://t-mao.github.io/projects/CUHK/), I prepared stereo images for endoscopic 3D reconstruction.
+[**The Chinese University of Hong Kong (CUHK)**](https://t-mao.github.io/projects/CUHK/) - *`Jun 2023 – Aug 2023`*
 
-</details>
+> **Summer Research Intern** · Ren Lab · *Endoscopic 3D Reconstruction*
+
+- Compared **four endoscopic datasets** to identify which provided the stereo images, depth maps, and camera poses needed for 3D reconstruction.
+- Adapted shell and MATLAB scripts to extract left and right frames from stereo video.
+- Documented how COLMAP represents camera poses and how those conventions map to NeRF inputs.
+
+### Industry
+
+- [**Veeva Systems**](https://t-mao.github.io/projects/Veeva/) — Associate Software Engineer in Test, Infrastructure
+  - Tested Vault Message Isolation across **four releases** and identified critical defects during the 26R2 rollout.
+  - Helped build the queue automation framework and worked with the automation team to distinguish flaky tests from intermittent product defects.
+  - Review workflows from an administrator’s perspective and propose design changes to developers.
+  - Received [two consecutive nominations](https://t-mao.github.io/projects/Veeva/#recognition) for the Platform Outstanding Contributor Award (26R2 and 26R3).
+
+- [**SupTech**](https://t-mao.github.io/projects/SupTech/) — Software Developer & Team Lead
+  - Led development of **two cross-platform Flutter apps** for customers and technicians to schedule and track service requests.
+
+- [**TZAppify**](https://t-mao.github.io/projects/TZAppify/) — Founder & iOS Developer
+  - Designed, built, tested, and published eight Swift apps, from visual planners to flashcards and writing tools.
+
+## Selected Projects
+
+- [**DoneTodo**](https://donetodo.vercel.app/en) — Compare planned and actual time in ten-minute blocks. *SwiftUI · React · TypeScript*
+- [**Longshot**](https://tongze-longshot.vercel.app/) — Stitch screenshots offline on your device. *React · TypeScript · PWA* · [Pixel-by-pixel export test](https://t-mao.github.io/projects/Longshot/#how-i-test-for-a-missing-line)
+- [**Humfolio**](https://humfolio.vercel.app/) — Turn a hummed tune into editable notes and export MIDI. *TypeScript · Web Audio* · [Detecting repeated notes](https://t-mao.github.io/projects/Humfolio/#find-the-boundary-between-repeated-notes)
+- [**CheckersAI**](https://t-mao.github.io/projects/CheckersAI/) — Choose moves with alpha-beta search and heuristic evaluation. *Python*
+- [**CSV Comparator**](https://github.com/T-Mao/csv-comparator) — Compare CSV files and report missing rows and mismatched fields. *Java · Gradle* · [JUnit tests](https://github.com/T-Mao/csv-comparator/blob/main/app/src/test/java/org/example/CsvComparatorTest.java)
+- [**RangeList**](https://github.com/T-Mao/range-list/blob/main/RangeList.js) — Update overlapping ranges by storing only the points where values change. *JavaScript*
+
+## Technical Skills
+
+- **Languages**
+  - Java, Python, Swift, Dart, JavaScript, TypeScript, C++, SQL
+- **Testing & Automation**
+  - JUnit, Playwright, Vitest, XCTest, XCUITest, Postman, GitHub Actions
+- **Mobile & Web**
+  - SwiftUI, UIKit, Flutter, React Native, React, Angular, Node.js
+- **Backend & Data**
+  - Spring Boot, Firebase, MySQL, MongoDB, REST, GraphQL, Docker
+- **Research & Design**
+  - MATLAB, COLMAP, Figma, UI prototyping, usability testing
 
 ## GitHub Stats
 <img width="1016" height="215" alt="image" src="https://github.com/user-attachments/assets/6f30fabd-b2d2-4b45-822a-baceaa37bbd7" />
+
+---
 
 If one of my apps has helped you, you can [buy me a coffee](https://buy.stripe.com/4gM3cwekGgA8cdj72K8IU00) ☕
